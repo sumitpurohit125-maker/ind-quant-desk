@@ -1,10 +1,52 @@
+streamlit
+yfinance
+pandas
+numpy
+scipy
+pytz
+
+
+
+
+
+
 requirements.txt
 
 
 
 
 
+
+
+
+
+
+
+
 requirements.txt
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+requirements.txt
+
+
+
+
+
+
+
+
 
 
 
